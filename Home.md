@@ -7,12 +7,12 @@ IceBridge Flight Summaries:
 https://nsidc.org/data/icebridge/campaign_data_summary.html  
 
 ### Pre-IceBridge ATM icessn  
-http://nsidc.org/data/BLATM2  
+https://nsidc.org/data/BLATM2  
 Level-2 elevation datasets are tab-delimited ascii files.  
 Time variables need to be converted to UTC.  
 
 ### IceBridge ATM icessn   
-http://nsidc.org/data/ILATM2  
+https://nsidc.org/data/ILATM2  
 Level-2 elevation datasets can be tab-delimited or comma-separated-values depending on the version of the data.  
 Time variables are in UTC.  
 
