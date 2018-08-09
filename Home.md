@@ -1,6 +1,4 @@
 Describes the programs and procedures to calculate elevation change rates from Level-2 Operation IceBridge Airborne Topographic Mapper (ATM) icessn data.  
-http://nsidc.org/data/docs/daac/icebridge/blatm2/index.html  
-http://nsidc.org/data/docs/daac/icebridge/ilatm2/  
 
 Acquire IceBridge ATM icessn data:  
 https://github.com/tsutterley/nsidc-earthdata
@@ -9,10 +7,12 @@ IceBridge Flight Summaries:
 https://nsidc.org/data/icebridge/campaign_data_summary.html  
 
 ### Pre-IceBridge ATM icessn  
+http://nsidc.org/data/BLATM2  
 Level-2 elevation datasets are tab-delimited ascii files.  
 Time variables need to be converted to UTC.  
 
 ### IceBridge ATM icessn   
+http://nsidc.org/data/ILATM2  
 Level-2 elevation datasets can be tab-delimited or comma-separated-values depending on the version of the data.  
 Time variables are in UTC.  
 
