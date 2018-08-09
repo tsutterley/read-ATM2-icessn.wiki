@@ -27,5 +27,5 @@ WEslope|West to East slope of the platelet (dimensionless)
 RMS|RMS fit of the ATM data to the plane. (meters)  
 npt_used|Number of points used in estimating the plane parameters  
 npt_edit|Number of points removed in estimating the plane parameters  
-distance|Distance of the center of the block from the centerline of the aircraft trajectory (meters)<br>(starboard = positive, port = negative)  
+distance|Distance of platelet center from the center-line of the aircraft trajectory (meters)<br>(starboard = positive, port = negative)  
 track|Track identifier<br>(numbered 1&hellip;n, starboard to port, and 0 = nadir)  
